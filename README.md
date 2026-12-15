@@ -12,3 +12,7 @@ Links que o site usa:
 - Instagram: https://www.instagram.com/clinicaldents0/
 
 Quando o domínio sair, adicionar `<link rel="canonical">`, `og:image` com a URL completa e o `sitemap.xml`.
+
+## Páginas
+- `index.html` (início), `servicos.html` (/servicos) e `duvidas.html` (/duvidas). O topo e o rodapé são copiados em cada página: ao mudar um, mude nos três.
+- Na Cloudflare, `/servicos` abre `servicos.html` automaticamente.
