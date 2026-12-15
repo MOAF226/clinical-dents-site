@@ -171,10 +171,12 @@ footer .legal { grid-column: 1 / -1; margin-top: 12px; padding-top: 14px; border
 .topo-pagina h1 { margin-top: 10px; font-size: clamp(32px, 3.6vw, 48px); max-width: 720px; }
 .topo-pagina .sub { margin-top: 16px; font-size: 17px; max-width: 620px; }
 .lista-servicos, .lista-duvidas { padding: 48px 0 64px; }
-.cartoes-pagina h2 { margin-top: 20px; font-size: 19px; line-height: 1.25; }
-.cartoes-pagina p { margin-top: 10px; font-size: 14px; }
-@media (max-width: 900px) { .cartoes-pagina { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 640px) { .cartoes-pagina { grid-template-columns: minmax(0, 1fr); } .cartoes-pagina h2 { margin-top: 2px; font-size: 17px; } .cartoes-pagina p { margin-top: 6px; } }
+.cartoes.cartoes-pagina { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cartoes-pagina > * { display: grid; grid-template-columns: 60px minmax(0, 1fr); column-gap: 22px; align-items: start; padding: 26px 26px 28px; }
+.cartoes-pagina .icone { grid-row: span 2; }
+.cartoes-pagina h2 { margin-top: 4px; font-size: 19px; line-height: 1.25; }
+.cartoes-pagina p { margin-top: 8px; font-size: 14.5px; }
+@media (max-width: 640px) { .cartoes.cartoes-pagina { grid-template-columns: minmax(0, 1fr); } .cartoes-pagina > * { grid-template-columns: 56px minmax(0, 1fr); column-gap: 16px; padding: 20px 18px; } .cartoes-pagina h2 { margin-top: 2px; font-size: 17px; } .cartoes-pagina p { margin-top: 6px; } }
 .faq { max-width: 820px; display: grid; gap: 10px; }
 .faq details { background: #fff; border: 1px solid #E6EDF4; border-radius: 16px; padding: 0 22px; }
 .faq summary { cursor: pointer; list-style: none; padding: 18px 28px 18px 0; position: relative; font-family: Manrope, sans-serif; font-weight: 500; font-size: 17px; color: var(--azul); }
