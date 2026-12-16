@@ -125,6 +125,7 @@ header .pilula { justify-self: end; min-height: 42px; font-size: 14px; padding: 
 .estrelas { color: var(--azul); font-size: 18px; letter-spacing: 2px; }
 .aval blockquote { margin: 14px 0 0; font-size: 16px; line-height: 1.55; color: var(--texto); }
 .aval figcaption { margin-top: 18px; font-weight: 600; font-size: 14px; }
+.acoes-aval { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .aval figcaption span { font-weight: 400; color: var(--cinza); }
 
 /* Onde estamos */
