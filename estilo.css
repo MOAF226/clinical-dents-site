@@ -68,7 +68,7 @@ header .pilula { justify-self: end; min-height: 42px; font-size: 14px; padding: 
 .quem .cont { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: center; }
 .composicao { position: relative; aspect-ratio: 1 / .9; }
 .composicao img { position: absolute; object-fit: cover; border-radius: 22px; }
-.composicao .c1 { left: 0; top: 0; width: 80%; height: 70%; object-position: 40% 50%; }
+.composicao .c1 { left: 0; top: 0; width: 80%; height: 70%; object-position: 50% 45%; }
 .composicao .c2 { right: 0; bottom: 0; width: 42%; height: 64%; border: 8px solid var(--fundo); border-radius: 26px; object-position: 50% 40%; }
 .quem .texto p { margin-top: 28px; font-size: 15px; max-width: 470px; }
 @media (max-width: 820px) { .quem .cont { grid-template-columns: minmax(0, 1fr); gap: 40px; } }
