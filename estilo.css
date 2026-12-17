@@ -159,8 +159,11 @@ header .pilula { justify-self: end; min-height: 42px; font-size: 14px; padding: 
 .final .circulo svg { top: -8%; height: 120%; }
 .final .risco svg { left: 0; width: 100%; bottom: -10px; height: 10px; }
 .final .acoes { text-align: center; margin-top: 34px; }
-.final .foto { width: 100%; aspect-ratio: 3 / 4; border-radius: 20px; object-fit: cover; }
-@media (max-width: 820px) { .final .caixa { grid-template-columns: minmax(0, 1fr); padding: 48px 24px; } .final .foto { display: none; } }
+.fotos-final { position: relative; aspect-ratio: 3 / 4.2; }
+.fotos-final img { position: absolute; object-fit: cover; border-radius: 20px; }
+.fotos-final .g1 { right: 0; top: 0; width: 86%; height: 84%; object-position: 50% 30%; }
+.fotos-final .g2 { left: 0; bottom: 0; width: 46%; height: 42%; border: 6px solid #fff; border-radius: 22px; object-position: 45% 35%; }
+@media (max-width: 820px) { .final .caixa { grid-template-columns: minmax(0, 1fr); padding: 48px 24px; } .fotos-final { max-width: 340px; width: 100%; margin: 0 auto; } }
 
 /* Rodapé */
 footer { background: #fff; padding: 36px 0 24px; }
